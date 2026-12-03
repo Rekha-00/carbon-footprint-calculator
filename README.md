@@ -2,7 +2,7 @@
 
 A Streamlit web app that estimates a person's yearly carbon footprint (in tonnes of CO2) from four everyday inputs: daily commute, monthly electricity use, daily meals and weekly waste. It uses India-specific emission factors and shows where the emissions come from.
 
-**Live app:** [Open the app](YOUR_STREAMLIT_URL)
+**Live app:** [Open the live app](https://personal-carbon-calculator.streamlit.app) 
 
 ## 📸 Screenshots
 
